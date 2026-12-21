@@ -1,4 +1,4 @@
-QupZillKa - lightweight web browser. Modified version of QupZilla browser.  
+QupZillKa - web browser (Qt 6, Qt WebEngine). Modified version of QupZilla browser.  
 
 Features:
  - RSS Reader (RSS, Atom)
